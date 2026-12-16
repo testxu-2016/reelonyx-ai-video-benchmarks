@@ -1,0 +1,4 @@
+site_name: ReelOnyx AI Video Benchmarks & Workflow Docs (2026)
+site_description: Open multi-model AI video benchmark documentation comparing Kling 4.0, Seedance 2.5 Audio, and Veo 3.1 Lite on ReelOnyx (reelonyx.org).
+nav:
+  - Overview & Same-Prompt Benchmarks: index.md
